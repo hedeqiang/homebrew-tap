@@ -1,6 +1,6 @@
 cask "stash" do
-  version "0.1.0-beta.8"
-  sha256 "313db9327a3bd70ac32532b93ff5add6e214744d4e4572577314be10cfa33c34"
+  version "0.1.0-beta.9"
+  sha256 "856e4c0cdd9ee5ff8f888078dc344c46d2da1a596a87a2916587780dcb6c3492"
 
   url "https://github.com/hedeqiang/stash/releases/download/v#{version}/Stash-#{version}.zip"
   name "Stash"
