@@ -7,7 +7,7 @@ cask "stash" do
   desc "Menu bar capture, clipboard history and translation"
   homepage "https://github.com/hedeqiang/stash"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Stash.app"
 end
