@@ -1,9 +1,9 @@
 # Homebrew cask for the Crewbase desktop app (macOS, universal).
-# The release workflow fills in 0.9.78 and 026e326da0cff9ba7ffd881955d3f159dff334cf00b7f45f31c574e073a98328 and pushes the result
+# The release workflow fills in 0.9.79 and 9ba11d8344f95a37272df5790a31aa7723658216f964c5aa6e48b4784141f075 and pushes the result
 # to the hedeqiang/homebrew-tap repository as Casks/crewbase.rb.
 cask "crewbase" do
-  version "0.9.78"
-  sha256 "026e326da0cff9ba7ffd881955d3f159dff334cf00b7f45f31c574e073a98328"
+  version "0.9.79"
+  sha256 "9ba11d8344f95a37272df5790a31aa7723658216f964c5aa6e48b4784141f075"
 
   url "https://github.com/hedeqiang/crewbase/releases/download/v#{version}/crewbase-#{version}.dmg"
   name "Crewbase"
